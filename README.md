@@ -22,7 +22,7 @@ Don't forget checking official [Antrophic skills](https://github.com/anthropics/
 
 ```bash
 # Clone to your Claude Code skills directory
-git clone https://github.com/YOUR_USERNAME/claude-skills-collection.git ~/.claude/skills-repo
+git clone https://github.com/jorgemarti/claude-skills-collection.git ~/.claude/skills-repo
 
 # Symlink specific skills you want to use
 ln -s ~/.claude/skills-repo/skills/drawio-cloud-architect ~/.claude/skills/drawio-cloud-architect
@@ -33,7 +33,7 @@ ln -s ~/.claude/skills-repo/skills/drawio-cloud-architect ~/.claude/skills/drawi
 ```bash
 # Download and extract a specific skill
 cd ~/.claude/skills
-curl -L https://github.com/YOUR_USERNAME/claude-skills-collection/archive/main.tar.gz | tar -xz --strip-components=2 claude-skills-collection-main/skills/drawio-cloud-architect
+curl -L https://github.com/jorgemarti/claude-skills-collection/archive/main.tar.gz | tar -xz --strip-components=2 claude-skills-collection-main/skills/drawio-cloud-architect
 ```
 
 ### Option 3: Project-Specific Installation
@@ -52,7 +52,6 @@ cp -r /path/to/drawio-cloud-architect .claude/skills/
 claude-skills-collection/
 ├── README.md                 # This file
 ├── LICENSE                   # MIT License
-├── CONTRIBUTING.md           # How to contribute
 └── skills/
     └── drawio-cloud-architect/
         ├── SKILL.md          # Main skill definition
@@ -86,10 +85,6 @@ description: Clear description of what the skill does and when to use it
 Instructions for Claude to follow when this skill is activated.
 ```
 
-## 🤝 Contributing
-
-We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
 ### Adding a New Skill
 
 1. Create a new directory under `skills/`
@@ -97,13 +92,6 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 3. Include relevant references, scripts, or assets
 4. Update this README's skill table
 5. Submit a pull request
-
-## 📋 Skill Ideas for Future Development
-
-- [ ] `terraform-security-reviewer` - Review Terraform plans for security issues
-- [ ] `kubernetes-manifest-generator` - Generate K8s manifests with security best practices
-- [ ] `aws-well-architected` - Evaluate architectures against AWS Well-Architected Framework
-- [ ] `incident-response-runbook` - Generate incident response documentation
 
 ## 📚 Resources
 
