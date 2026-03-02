@@ -15,6 +15,7 @@ Don't forget checking official [Antrophic skills](https://github.com/anthropics/
 | Skill | Description | Use Cases |
 |-------|-------------|-----------|
 | [drawio-cloud-architect](skills/drawio-cloud-architect/) | Generate professional draw.io architecture diagrams using official cloud provider shapes (AWS, Azure, GCP, Kubernetes) | Infrastructure diagrams, security architecture, network topology |
+| [save-to-obsidian](skills/save-to-obsidian/) | Save conversation summaries and notes to a local Obsidian vault as Obsidian Flavored Markdown | Capturing ideas, decisions, session summaries, code snippets |
 
 ## 🚀 Installation
 
@@ -53,10 +54,12 @@ claude-skills-collection/
 ├── README.md                 # This file
 ├── LICENSE                   # MIT License
 └── skills/
-    └── drawio-cloud-architect/
-        ├── SKILL.md          # Main skill definition
-        ├── references/       # Shape libraries and styling guides
-        └── examples/         # Working diagram examples
+    ├── drawio-cloud-architect/
+    │   ├── SKILL.md          # Main skill definition
+    │   ├── references/       # Shape libraries and styling guides
+    │   └── examples/         # Working diagram examples
+    └── save-to-obsidian/
+        └── SKILL.md          # Main skill definition
 ```
 
 ## 🔧 Skill Anatomy
