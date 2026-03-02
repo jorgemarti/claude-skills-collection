@@ -19,14 +19,18 @@ Don't forget checking official [Antrophic skills](https://github.com/anthropics/
 
 ## 🚀 Installation
 
-### Option 1: Clone Entire Repository (Recommended for Teams)
+### Option 1: Clone Entire Repository (Recommended)
 
 ```bash
-# Clone to your Claude Code skills directory
-git clone https://github.com/jorgemarti/claude-skills-collection.git ~/.claude/skills-repo
+# Clone into your ~/.claude directory
+git clone https://github.com/jorgemarti/claude-skills-collection.git ~/.claude/claude-skills-collection
 
-# Symlink specific skills you want to use
-ln -s ~/.claude/skills-repo/skills/drawio-cloud-architect ~/.claude/skills/drawio-cloud-architect
+# Create the skills directory if it doesn't exist
+mkdir -p ~/.claude/skills
+
+# Symlink specific skills you want to use (relative paths keep things portable)
+ln -s ../claude-skills-collection/skills/drawio-cloud-architect/ ~/.claude/skills/drawio
+ln -s ../claude-skills-collection/skills/save-to-obsidian/ ~/.claude/skills/save-to-obsidian
 ```
 
 ### Option 2: Download Individual Skill
