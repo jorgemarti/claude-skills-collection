@@ -39,13 +39,15 @@ which should be set in `~/.claude/settings.json` under the `env` key:
 
 ## Filename Convention
 
-Use the format: `YYYY-MM-DD-<short-slug>.md`
+Use short, descriptive plain English names in kebab-case: `<short-slug>.md`
 
-- Date comes from the current system date (`date +%Y-%m-%d`)
 - The slug should be 2-4 lowercase words separated by hyphens, derived from the
-  main topic (e.g., `2025-07-15-guardduty-multi-account.md`)
-- If multiple notes are saved on the same day with similar topics, append a
-  numeric suffix: `2025-07-15-guardduty-multi-account-2.md`
+  main topic (e.g., `guardduty-multi-account.md`, `labrador-vs-shepherd.md`)
+- The goal is to know at a glance what the note is about — no date prefix
+- The date is already captured in the frontmatter `date` field, so it doesn't
+  need to be in the filename
+- If a file with the same name already exists, append a numeric suffix:
+  `guardduty-multi-account-2.md`
 
 ## Note Structure
 
@@ -133,7 +135,7 @@ Before writing the file, verify:
 
 - [ ] Frontmatter is valid YAML with no tabs (spaces only)
 - [ ] The `ai-generated` tag is present
-- [ ] Date in frontmatter matches the filename date
+- [ ] Date in frontmatter matches the current date
 - [ ] Code blocks have language identifiers (```python, ```bash, etc.)
 - [ ] No broken wikilinks syntax (use `[[double brackets]]`)
 - [ ] Callout syntax is correct (`> [!type]` on its own line)
